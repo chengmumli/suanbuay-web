@@ -16,6 +16,12 @@ a{color:inherit}
 
 .hero{position:relative}
 .ph{display:flex;align-items:center;justify-content:center;text-align:center;padding:12px;background:var(--pink-l);border:2px dashed var(--pink);color:var(--gold-d);font-size:.85rem;border-radius:16px}
+.photo{display:block;width:100%;height:auto;object-fit:cover;border-radius:16px;background:var(--pink-l)}
+.photo.sq{aspect-ratio:1/1}
+.hero-img{border-radius:0;min-height:300px;max-height:460px;object-position:50% 70%}
+.pos-a{object-position:50% 68%}
+.pos-b{object-position:50% 55%}
+.pos-c{object-position:50% 72%}
 .ph-hero{border-radius:0;border-width:0 0 2px;min-height:300px}
 .ph-sq{aspect-ratio:1/1}
 .ph-map{min-height:240px;margin-bottom:16px}

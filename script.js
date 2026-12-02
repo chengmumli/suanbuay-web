@@ -8,7 +8,8 @@
   function apply() {
     document.documentElement.lang = lang;
     document.querySelectorAll('[data-th]').forEach(function (el) {
-      el.textContent = el.getAttribute('data-' + lang);
+      if (el.tagName === 'IMG') el.alt = el.getAttribute('data-' + lang);
+      else el.textContent = el.getAttribute('data-' + lang);
     });
     btn.textContent = lang === 'th' ? 'EN' : 'ไทย';
     document.title = lang === 'th'
