@@ -8,7 +8,13 @@ body{font-family:'Mali','Sarabun',system-ui,sans-serif;background:var(--cream);c
 a{color:inherit}
 
 .topbar{position:sticky;top:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:10px 16px;background:var(--cream);border-bottom:2px solid var(--pink-l)}
-.brand{font-weight:700;font-size:1.05rem;text-decoration:none;color:var(--gold-d)}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.05rem;text-decoration:none;color:var(--gold-d)}
+.logo{width:40px;height:40px;border-radius:50%;background:#fff;flex:none}
+figure{margin:0}
+.hero-fig{position:relative}
+.credit{font-size:.75rem;color:var(--gold-d);text-align:right;margin-top:4px}
+.hero-fig .credit{position:absolute;right:10px;bottom:8px;margin:0;padding:1px 8px;border-radius:999px;background:rgba(255,248,236,.85)}
+.credit-line{font-size:.75rem;text-align:right;margin-top:6px;color:var(--gold-d)}
 .lang{font:inherit;font-weight:700;border:2px solid var(--pink);background:#fff;color:var(--ink);border-radius:999px;padding:4px 14px;cursor:pointer}
 .nav{position:sticky;top:55px;z-index:9;display:flex;gap:8px;overflow-x:auto;padding:8px 16px;background:var(--cream2);scrollbar-width:none}
 .nav::-webkit-scrollbar{display:none}
