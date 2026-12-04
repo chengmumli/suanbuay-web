@@ -31,6 +31,7 @@ figure{margin:0}
 .ph-hero{border-radius:0;border-width:0 0 2px;min-height:300px}
 .ph-sq{aspect-ratio:1/1}
 .ph-map{min-height:240px;margin-bottom:16px}
+.map{display:block;width:100%;height:300px;border:0;border-radius:16px;margin-bottom:16px;background:var(--pink-l)}
 .hero-text{padding:24px 20px 32px;text-align:center}
 .eyebrow{color:var(--gold-d);font-weight:600}
 h1{font-size:2rem;line-height:1.3;margin:4px 0 8px;color:var(--gold-d)}
