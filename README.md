@@ -33,8 +33,8 @@
 - [x] แผนที่ Google Maps และปุ่มนำทาง
 - [ ] วัน-เวลาเปิด
 - [ ] เบอร์โทร
-- [x] ลิงก์ TikTok (@kodchanipa193) และ Facebook
-- [ ] ลิงก์ Instagram / YouTube
+- [x] ลิงก์ TikTok (@kodchanipa193), Facebook และ Instagram (@ulong_plumgarden)
+- [ ] ลิงก์ YouTube
 - [ ] รูปสินค้า: บ๊วยดอง, บ๊วยหวาน, เหล้าบ๊วย, ไซรัปบ๊วย
 
 ## หมายเหตุ
